@@ -99,6 +99,18 @@
       animation: fadeIn 0.2s ease-out forwards;
     }
   </style>
+  <!-- Mesin Penerjemah Rumus Matematika (KaTeX) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+
+<style>
+  /* Memaksa semua huruf di dalam rumus tampil tegak lurus (tidak miring) */
+  .katex .mathnormal,
+  .katex .mathit {
+    font-style: normal !important;
+  }
+</style>
 </head>
 <body class="bg-[#0D0F0E] text-[#D1D5DB] m-0 p-0">
   <div id="cat-skd-root">
@@ -2807,5 +2819,27 @@
       }
     })();
   </script>
+  <!-- Skrip Otomatis Terjemahkan Rumus Saat Soal Muncul dari Database -->
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    function terjemahkanRumus() {
+      if (typeof renderMathInElement === "function") {
+        pemantau.disconnect();
+        renderMathInElement(document.body, {
+          delimiters: [
+            {left: "$$", right: "$$", display: true},
+            {left: "$", right: "$", display: false}
+          ],
+          throwOnError: false
+        });
+        pemantau.observe(document.body, { childList: true, subtree: true });
+      }
+    }
+
+    const pemantau = new MutationObserver(terjemahkanRumus);
+    pemantau.observe(document.body, { childList: true, subtree: true });
+    terjemahkanRumus();
+  });
+</script>
 </body>
 </html>
