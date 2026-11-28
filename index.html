@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#0D0F0E" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <title>CAT SKD PRO — Try Out SKD CPNS & Kedinasan</title>
+  <title>BRIJ ACADEMY — Try Out SKD CPNS & Kedinasan</title>
 
   <!-- Google Fonts: Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -80,7 +80,7 @@
       background-color: #191D1B;
       border: 1px solid #242927;
       border-radius: 16px;
-      transition: border-color 0.2s ease;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
     }
     .bento-card:hover {
       border-color: #2E3532;
@@ -91,6 +91,109 @@
       border: 1px solid #365314;
     }
 
+    /* =========================================================================
+       MODE TERANG (LIGHT MODE OVERRIDES)
+       ========================================================================= */
+    html.light body,
+    html.light #cat-skd-root {
+      background-color: #F4F6F5 !important;
+      color: #374151 !important;
+    }
+    html.light #cat-skd-root::-webkit-scrollbar-track,
+    html.light .custom-scroll::-webkit-scrollbar-track {
+      background: #E5E7EB;
+    }
+    html.light #cat-skd-root::-webkit-scrollbar-thumb,
+    html.light .custom-scroll::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+    }
+    html.light .bento-card {
+      background-color: #FFFFFF !important;
+      border-color: #E2E8F0 !important;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+    html.light .bento-card:hover {
+      border-color: #CBD5E1 !important;
+    }
+    html.light .bg-\[\#0D0F0E\] {
+      background-color: #F4F6F5 !important;
+    }
+    html.light .bg-\[\#0D0F0E\]\/90 {
+      background-color: rgba(244, 246, 245, 0.92) !important;
+    }
+    html.light .bg-\[\#0D0F0E\]\/95 {
+      background-color: rgba(244, 246, 245, 0.96) !important;
+    }
+    html.light .bg-\[\#121514\] {
+      background-color: #FFFFFF !important;
+    }
+    html.light .bg-\[\#121514\]\/70 {
+      background-color: rgba(248, 250, 252, 0.9) !important;
+    }
+    html.light .bg-\[\#121514\]\/90 {
+      background-color: rgba(255, 255, 255, 0.95) !important;
+    }
+    html.light .bg-\[\#191D1B\] {
+      background-color: #FFFFFF !important;
+    }
+    html.light .bg-\[\#222725\] {
+      background-color: #F1F5F9 !important;
+    }
+    html.light .hover\:bg-\[\#222725\]\/40:hover {
+      background-color: rgba(241, 245, 249, 0.7) !important;
+    }
+    html.light .hover\:bg-\[\#2E3532\]:hover,
+    html.light .hover\:bg-\[\#191D1B\]:hover {
+      background-color: #E2E8F0 !important;
+    }
+    html.light .border-\[\#242927\],
+    html.light .border-\[\#2C3330\],
+    html.light .border-\[\#2E3532\],
+    html.light .divide-\[\#242927\] > :not([hidden]) ~ :not([hidden]) {
+      border-color: #E2E8F0 !important;
+    }
+    html.light .hover\:border-\[\#3A423E\]:hover {
+      border-color: #94A3B8 !important;
+    }
+    html.light .text-white {
+      color: #0F172A !important;
+    }
+    html.light .hover\:text-white:hover {
+      color: #0F172A !important;
+    }
+    html.light .text-\[\#D1D5DB\] {
+      color: #334155 !important;
+    }
+    html.light .text-\[\#717A76\] {
+      color: #64748B !important;
+    }
+    html.light .placeholder-\[\#717A76\]::placeholder {
+      color: #94A3B8 !important;
+    }
+    html.light .text-\[\#A8F53B\] {
+      color: #4D7C0F !important;
+    }
+    html.light .gradient-lime-card .text-white,
+    html.light .bg-black\/40 .text-white {
+      color: #FFFFFF !important;
+    }
+    html.light .gradient-lime-card .text-\[\#D1D5DB\],
+    html.light .gradient-lime-card .text-\[\#D1D5DB\]\/90,
+    html.light .bg-black\/40 .text-\[\#D1D5DB\] {
+      color: #E2E8F0 !important;
+    }
+    html.light .gradient-lime-card .text-\[\#A8F53B\],
+    html.light .bg-black\/40 .text-\[\#A8F53B\] {
+      color: #A8F53B !important;
+    }
+    html.light pre.text-\[\#A8F53B\] {
+      background-color: #0F172A !important;
+      color: #A8F53B !important;
+    }
+    html.light .bg-\[\#A8F53B\]\/15 {
+      background-color: rgba(132, 204, 22, 0.16) !important;
+    }
+
     @keyframes fadeIn {
       from { opacity: 0; transform: translateY(4px); }
       to { opacity: 1; transform: translateY(0); }
@@ -99,7 +202,7 @@
       animation: fadeIn 0.2s ease-out forwards;
     }
   </style>
-  <!-- Mesin Penerjemah Rumus Matematika (KaTeX) -->
+<!-- Mesin Penerjemah Rumus Matematika (KaTeX) -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
@@ -140,8 +243,8 @@
       // PWA Manifest & Service Worker (Aman untuk Iframe Sandbox & HTTPS)
       try {
         var manifestObj = {
-          name: "CAT SKD PRO - Try Out CPNS & Kedinasan",
-          short_name: "CAT SKD PRO",
+          name: "BRIJ ACADEMY - Try Out CPNS & Kedinasan",
+          short_name: "BRIJ ACADEMY",
           start_url: ".",
           display: "standalone",
           background_color: "#0D0F0E",
@@ -192,7 +295,7 @@
       // =========================================================================
       var SUPABASE_SQL_SCHEMA = [
         "-- ============================================================================",
-        "-- SKEMA DATABASE SUPABASE (POSTGRESQL) - CAT SKD PRO (CPNS & KEDINASAN)",
+        "-- SKEMA DATABASE SUPABASE (POSTGRESQL) - BRIJ ACADEMY (CPNS & KEDINASAN)",
         "-- Jalankan skrip ini di SQL Editor Supabase Anda",
         "-- ============================================================================",
         "CREATE EXTENSION IF NOT EXISTS \"pgcrypto\";",
@@ -426,15 +529,39 @@
       };
 
       // =========================================================================
-      // 4. GLOBAL STATE
+      // 4. GLOBAL STATE & THEME MANAGER
       // =========================================================================
+      var savedTheme = 'dark';
+      try {
+        var storedTheme = localStorage.getItem('brij_theme_mode');
+        if (storedTheme === 'light' || storedTheme === 'dark') {
+          savedTheme = storedTheme;
+        }
+      } catch (e) {}
+
+      function applyThemeClass(mode) {
+        var htmlEl = document.documentElement;
+        if (mode === 'light') {
+          htmlEl.classList.remove('dark');
+          htmlEl.classList.add('light');
+        } else {
+          htmlEl.classList.remove('light');
+          htmlEl.classList.add('dark');
+        }
+        var metaTheme = document.querySelector('meta[name="theme-color"]');
+        if (metaTheme) {
+          metaTheme.setAttribute('content', mode === 'light' ? '#F4F6F5' : '#0D0F0E');
+        }
+      }
+      applyThemeClass(savedTheme);
+
       var state = {
+        theme: savedTheme,
         isLoading: false,
         auth: {
           isAuthenticated: false,
           role: null, // 'admin' | 'peserta'
-          user: null,
-          loginTab: 'peserta'
+          user: null
         },
         activeMenu: 'dashboard',
         paketList: IS_PREVIEW ? cloneObj(PREVIEW_DATA.paket_tryout) : [],
@@ -466,6 +593,19 @@
         activeReviewResultId: null,
         pendingConfirmCallback: null
       };
+
+      function renderThemeToggleButton() {
+        var isLight = state.theme === 'light';
+        var iconName = isLight ? 'moon' : 'sun';
+        var labelText = isLight ? 'Mode Gelap' : 'Mode Terang';
+        return (
+          '<button type="button" onclick="window.app.toggleTheme()" title="Ganti ' + labelText + '" ' +
+            'class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#191D1B] border border-[#242927] hover:border-[#A8F53B] text-xs font-semibold text-[#D1D5DB] hover:text-white transition">' +
+            '<i data-lucide="' + iconName + '" class="w-4 h-4 text-[#A8F53B]"></i>' +
+            '<span class="hidden sm:inline">' + labelText + '</span>' +
+          '</button>'
+        );
+      }
 
       // =========================================================================
       // 5. UTILITY HELPERS (DEFENSIVE & SANDBOX-SAFE)
@@ -806,7 +946,6 @@
       // 9. UI RENDERERS
       // =========================================================================
       function renderLoginScreen() {
-        var tab = state.auth.loginTab;
         var previewBanner = '';
         if (IS_PREVIEW) {
           previewBanner =
@@ -822,85 +961,50 @@
             '</div>';
         }
 
-        var formHtml = '';
-        if (tab === 'peserta') {
-          formHtml =
-            '<form onsubmit="window.app.submitPesertaLogin(event)" class="space-y-4">' +
-              '<div>' +
-                '<label class="block text-xs font-semibold uppercase tracking-wider text-[#717A76] mb-1.5">Nomor Peserta / Username</label>' +
-                '<div class="relative">' +
-                  '<i data-lucide="id-card" class="w-4 h-4 text-[#717A76] absolute left-3.5 top-1/2 -translate-y-1/2"></i>' +
-                  '<input type="text" id="login-peserta-user" required placeholder="Contoh: 2026001001" value="' + (IS_PREVIEW ? '2026001001' : '') + '" ' +
-                    'class="w-full pl-10 pr-4 py-3 rounded-xl bg-[#222725] border border-[#242927] focus:border-[#A8F53B] focus:outline-none text-sm text-white placeholder-[#717A76]" />' +
-                '</div>' +
+        var formHtml =
+          '<form onsubmit="window.app.submitUnifiedLogin(event)" class="space-y-4">' +
+            '<div>' +
+              '<label class="block text-xs font-semibold uppercase tracking-wider text-[#717A76] mb-1.5">Nomor Peserta / Email Admin</label>' +
+              '<div class="relative">' +
+                '<i data-lucide="user-check" class="w-4 h-4 text-[#717A76] absolute left-3.5 top-1/2 -translate-y-1/2"></i>' +
+                '<input type="text" id="login-identifier" required placeholder="Masukkan No. Peserta atau Email Admin" value="' + (IS_PREVIEW ? '2026001001' : '') + '" ' +
+                  'class="w-full pl-10 pr-4 py-3 rounded-xl bg-[#222725] border border-[#242927] focus:border-[#A8F53B] focus:outline-none text-sm text-white placeholder-[#717A76]" />' +
               '</div>' +
-              '<div>' +
-                '<label class="block text-xs font-semibold uppercase tracking-wider text-[#717A76] mb-1.5">Password Ujian</label>' +
-                '<div class="relative">' +
-                  '<i data-lucide="key-round" class="w-4 h-4 text-[#717A76] absolute left-3.5 top-1/2 -translate-y-1/2"></i>' +
-                  '<input type="password" id="login-peserta-pass" required placeholder="••••••••" value="' + (IS_PREVIEW ? '123' : '') + '" ' +
-                    'class="w-full pl-10 pr-4 py-3 rounded-xl bg-[#222725] border border-[#242927] focus:border-[#A8F53B] focus:outline-none text-sm text-white placeholder-[#717A76]" />' +
-                '</div>' +
+            '</div>' +
+            '<div>' +
+              '<label class="block text-xs font-semibold uppercase tracking-wider text-[#717A76] mb-1.5">Password</label>' +
+              '<div class="relative">' +
+                '<i data-lucide="key-round" class="w-4 h-4 text-[#717A76] absolute left-3.5 top-1/2 -translate-y-1/2"></i>' +
+                '<input type="password" id="login-password" required placeholder="••••••••" value="' + (IS_PREVIEW ? '123' : '') + '" ' +
+                  'class="w-full pl-10 pr-4 py-3 rounded-xl bg-[#222725] border border-[#242927] focus:border-[#A8F53B] focus:outline-none text-sm text-white placeholder-[#717A76]" />' +
               '</div>' +
-              '<button type="submit" ' + (state.isLoading ? 'disabled' : '') + ' ' +
-                'class="w-full py-3.5 rounded-full bg-[#A8F53B] hover:brightness-110 text-[#0D0F0E] font-bold text-sm transition flex items-center justify-center gap-2 mt-2 shadow-lg shadow-[#A8F53B]/15">' +
-                '<span>' + (state.isLoading ? 'Memverifikasi...' : 'Masuk Portal Ujian CAT') + '</span>' +
-                '<i data-lucide="arrow-right" class="w-4 h-4"></i>' +
-              '</button>' +
-            '</form>';
-        } else {
-          formHtml =
-            '<form onsubmit="window.app.submitAdminLogin(event)" class="space-y-4">' +
-              '<div>' +
-                '<label class="block text-xs font-semibold uppercase tracking-wider text-[#717A76] mb-1.5">Email Administrator</label>' +
-                '<div class="relative">' +
-                  '<i data-lucide="mail" class="w-4 h-4 text-[#717A76] absolute left-3.5 top-1/2 -translate-y-1/2"></i>' +
-                  '<input type="email" id="login-admin-email" required placeholder="admin@catskd.id" value="' + (IS_PREVIEW ? 'admin@catskd.id' : '') + '" ' +
-                    'class="w-full pl-10 pr-4 py-3 rounded-xl bg-[#222725] border border-[#242927] focus:border-[#A8F53B] focus:outline-none text-sm text-white placeholder-[#717A76]" />' +
-                '</div>' +
-              '</div>' +
-              '<div>' +
-                '<label class="block text-xs font-semibold uppercase tracking-wider text-[#717A76] mb-1.5">Password Supabase Auth</label>' +
-                '<div class="relative">' +
-                  '<i data-lucide="lock" class="w-4 h-4 text-[#717A76] absolute left-3.5 top-1/2 -translate-y-1/2"></i>' +
-                  '<input type="password" id="login-admin-pass" required placeholder="••••••••" value="' + (IS_PREVIEW ? 'admin123' : '') + '" ' +
-                    'class="w-full pl-10 pr-4 py-3 rounded-xl bg-[#222725] border border-[#242927] focus:border-[#A8F53B] focus:outline-none text-sm text-white placeholder-[#717A76]" />' +
-                '</div>' +
-              '</div>' +
-              '<button type="submit" ' + (state.isLoading ? 'disabled' : '') + ' ' +
-                'class="w-full py-3.5 rounded-full bg-[#A8F53B] hover:brightness-110 text-[#0D0F0E] font-bold text-sm transition flex items-center justify-center gap-2 mt-2 shadow-lg shadow-[#A8F53B]/15">' +
-                '<span>' + (state.isLoading ? 'Menghubungkan...' : 'Masuk Dashboard Admin') + '</span>' +
-                '<i data-lucide="arrow-right" class="w-4 h-4"></i>' +
-              '</button>' +
-            '</form>';
-        }
+            '</div>' +
+            '<button type="submit" ' + (state.isLoading ? 'disabled' : '') + ' ' +
+              'class="w-full py-3.5 rounded-full bg-[#A8F53B] hover:brightness-110 text-[#0D0F0E] font-bold text-sm transition flex items-center justify-center gap-2 mt-2 shadow-lg shadow-[#A8F53B]/15">' +
+              '<span>' + (state.isLoading ? 'Memverifikasi...' : 'Masuk Portal BRIJ ACADEMY') + '</span>' +
+              '<i data-lucide="arrow-right" class="w-4 h-4"></i>' +
+            '</button>' +
+          '</form>';
 
         return (
           '<div class="min-h-screen flex flex-col justify-between bg-[#0D0F0E] px-4 py-6 sm:px-8">' +
+            '<div class="flex items-center justify-end max-w-5xl mx-auto w-full">' +
+              renderThemeToggleButton() +
+            '</div>' +
             previewBanner +
             '<div class="max-w-md mx-auto w-full my-auto">' +
               '<div class="text-center mb-8">' +
                 '<div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-[#A8F53B] text-[#0D0F0E] shadow-lg shadow-[#A8F53B]/20 mb-4">' +
                   '<i data-lucide="shield-check" class="w-8 h-8"></i>' +
                 '</div>' +
-                '<h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">CAT SKD PRO</h1>' +
-                '<p class="text-sm text-[#717A76] mt-1">Simulasi Try Out CPNS & Sekolah Kedinasan</p>' +
+                '<h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">BRIJ ACADEMY</h1>' +
+                '<p class="text-sm text-[#717A76] mt-1">PORTAL CAT SKD BRIJ AKADEMI</p>' +
               '</div>' +
               '<div class="bento-card p-6 sm:p-8 shadow-2xl">' +
-                '<div class="grid grid-cols-2 gap-1.5 p-1.5 bg-[#121514] rounded-xl border border-[#242927] mb-6">' +
-                  '<button type="button" onclick="window.app.setLoginTab(\'peserta\')" class="py-2.5 px-3 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 ' + (tab === 'peserta' ? 'bg-[#A8F53B] text-[#0D0F0E]' : 'text-[#717A76] hover:text-white') + '">' +
-                    '<i data-lucide="user-check" class="w-4 h-4"></i>' +
-                    '<span>Peserta CAT</span>' +
-                  '</button>' +
-                  '<button type="button" onclick="window.app.setLoginTab(\'admin\')" class="py-2.5 px-3 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 ' + (tab === 'admin' ? 'bg-[#A8F53B] text-[#0D0F0E]' : 'text-[#717A76] hover:text-white') + '">' +
-                    '<i data-lucide="lock" class="w-4 h-4"></i>' +
-                    '<span>Admin Panel</span>' +
-                  '</button>' +
-                '</div>' +
                 formHtml +
               '</div>' +
             '</div>' +
-            '<p class="text-center text-xs text-[#717A76] mt-6">&copy; ' + new Date().getFullYear() + ' CAT SKD PRO &bull; Standar Passing Grade PermenPAN-RB Terbaru</p>' +
+            '<p class="text-center text-xs text-[#717A76] mt-6">&copy; ' + new Date().getFullYear() + ' BRIJ ACADEMY &bull; Standar Passing Grade PermenPAN-RB Terbaru</p>' +
           '</div>'
         );
       }
@@ -1548,8 +1652,6 @@
             var hasAns = !!session.answers[q.id];
             var isMarkedRagu = !!session.ragu[q.id];
 
-            // Indikator Warna:
-            // Lime (#A8F53B) = Aktif, Emerald (#22C55E) = Sudah Dijawab, Amber (#F59E0B) = Ragu-ragu, Gelap (#222725) = Belum Dijawab
             var colorClass = 'bg-[#222725] border-[#2C3330] text-[#717A76] hover:text-white';
             if (isCurrent) {
               colorClass = 'bg-[#A8F53B] border-[#A8F53B] text-[#0D0F0E] font-extrabold shadow-md shadow-[#A8F53B]/20';
@@ -1660,15 +1762,18 @@
                   '</div>' +
                 '</div>' +
 
-                '<div class="flex items-center gap-2 lg:hidden shrink-0">' +
-                  '<div class="px-3 py-1.5 rounded-xl bg-[#191D1B] border border-[#242927] flex items-center gap-1.5">' +
-                    '<i data-lucide="timer" class="w-3.5 h-3.5 text-[#A8F53B]"></i>' +
-                    '<span class="cat-timer-live text-xs sm:text-sm font-extrabold text-white tabular-nums">' + formatTimer(session.remainingSeconds) + '</span>' +
+                '<div class="flex items-center gap-2 shrink-0">' +
+                  renderThemeToggleButton() +
+                  '<div class="flex items-center gap-2 lg:hidden">' +
+                    '<div class="px-3 py-1.5 rounded-xl bg-[#191D1B] border border-[#242927] flex items-center gap-1.5">' +
+                      '<i data-lucide="timer" class="w-3.5 h-3.5 text-[#A8F53B]"></i>' +
+                      '<span class="cat-timer-live text-xs sm:text-sm font-extrabold text-white tabular-nums">' + formatTimer(session.remainingSeconds) + '</span>' +
+                    '</div>' +
+                    '<button type="button" onclick="window.app.toggleMobileCatNav(true)" class="px-3 py-2 rounded-xl bg-[#191D1B] border border-[#A8F53B]/50 text-[#A8F53B] text-xs font-bold flex items-center gap-1.5">' +
+                      '<i data-lucide="layout-grid" class="w-4 h-4"></i>' +
+                      '<span class="tabular-nums">' + answeredCount + '/' + questions.length + '</span>' +
+                    '</button>' +
                   '</div>' +
-                  '<button type="button" onclick="window.app.toggleMobileCatNav(true)" class="px-3 py-2 rounded-xl bg-[#191D1B] border border-[#A8F53B]/50 text-[#A8F53B] text-xs font-bold flex items-center gap-1.5">' +
-                    '<i data-lucide="layout-grid" class="w-4 h-4"></i>' +
-                    '<span class="tabular-nums">' + answeredCount + '/' + questions.length + '</span>' +
-                  '</button>' +
                 '</div>' +
               '</div>' +
             '</header>' +
@@ -1915,6 +2020,7 @@
                 '</div>' +
                 '<div class="flex items-center gap-2.5">' +
                   (IS_PREVIEW ? '<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#A8F53B]/15 border border-[#A8F53B]/30 text-[#A8F53B] text-[11px] font-semibold"><span class="w-1.5 h-1.5 rounded-full bg-[#A8F53B]"></span>Mode Preview Aktif</span>' : '') +
+                  renderThemeToggleButton() +
                   (!IS_PREVIEW && isAdmin ? '<button type="button" onclick="window.app.syncData()" class="p-2 rounded-xl bg-[#191D1B] border border-[#242927] text-[#D1D5DB] hover:text-[#A8F53B] transition"><i data-lucide="refresh-cw" class="w-4 h-4 ' + (state.isLoading ? 'animate-spin' : '') + '"></i></button>' : '') +
                   '<button type="button" onclick="window.app.logout()" class="md:hidden p-2 rounded-xl bg-[#191D1B] border border-[#242927] text-[#F87171]"><i data-lucide="log-out" class="w-4 h-4"></i></button>' +
                 '</div>' +
@@ -1941,14 +2047,18 @@
       // =========================================================================
       window.app = {
         closeModal: closeModal,
+        toggleTheme: function () {
+          state.theme = state.theme === 'dark' ? 'light' : 'dark';
+          applyThemeClass(state.theme);
+          try {
+            localStorage.setItem('brij_theme_mode', state.theme);
+          } catch (e) {}
+          render();
+        },
         executeConfirm: async function () {
           var fn = state.pendingConfirmCallback;
           closeModal();
           if (typeof fn === 'function') await fn();
-        },
-        setLoginTab: function (tab) {
-          state.auth.loginTab = tab;
-          render();
         },
         quickLoginPeserta: function () {
           var first = state.pesertaList[0];
@@ -1968,12 +2078,18 @@
           showToast('Masuk sebagai Admin (Mode Preview)');
           render();
         },
-        submitPesertaLogin: async function (e) {
+        submitUnifiedLogin: async function (e) {
           e.preventDefault();
-          var u = (document.getElementById('login-peserta-user').value || '').trim();
-          var p = document.getElementById('login-peserta-pass').value || '';
+          var identifier = (document.getElementById('login-identifier').value || '').trim();
+          var password = document.getElementById('login-password').value || '';
+          var isEmailAdmin = identifier.indexOf('@') !== -1;
+
           if (IS_PREVIEW) {
-            var found = state.pesertaList.find(function (x) { return x.username === u && x.password === p; }) || state.pesertaList[0];
+            if (isEmailAdmin || identifier.toLowerCase() === 'admin') {
+              window.app.quickLoginAdmin();
+              return;
+            }
+            var found = state.pesertaList.find(function (x) { return x.username === identifier && x.password === password; }) || state.pesertaList[0];
             if (!found) {
               showToast('Akun peserta tidak ditemukan.', 'error');
               return;
@@ -1986,59 +2102,47 @@
             render();
             return;
           }
+
           if (!supabaseClient) {
             showToast('Konfigurasi Supabase belum diisi.', 'error');
             return;
           }
+
           state.isLoading = true;
           render();
+
           try {
-            var res = await supabaseClient.from('peserta').select('*').eq('username', u).eq('password', p).maybeSingle();
-            if (res.error) throw res.error;
-            if (!res.data) {
-              showToast('Nomor Peserta atau Password salah!', 'error');
-              state.isLoading = false;
-              render();
-              return;
+            if (isEmailAdmin) {
+              var adminRes = await supabaseClient.auth.signInWithPassword({ email: identifier, password: password });
+              if (adminRes.error) throw adminRes.error;
+              state.auth.isAuthenticated = true;
+              state.auth.role = 'admin';
+              state.auth.user = {
+                id: adminRes.data.user.id,
+                email: adminRes.data.user.email,
+                nama: adminRes.data.user.email.split('@')[0]
+              };
+              state.activeMenu = 'dashboard';
+              showToast('Login Admin berhasil!');
+              await syncSupabaseData();
+            } else {
+              var pesertaRes = await supabaseClient.from('peserta').select('*').eq('username', identifier).eq('password', password).maybeSingle();
+              if (pesertaRes.error) throw pesertaRes.error;
+              if (!pesertaRes.data) {
+                showToast('Nomor Peserta / Email atau Password salah!', 'error');
+                state.isLoading = false;
+                render();
+                return;
+              }
+              state.auth.isAuthenticated = true;
+              state.auth.role = 'peserta';
+              state.auth.user = pesertaRes.data;
+              state.activeMenu = 'dashboard';
+              showToast('Selamat datang, ' + pesertaRes.data.nama_lengkap + '!');
+              await syncSupabaseData();
             }
-            state.auth.isAuthenticated = true;
-            state.auth.role = 'peserta';
-            state.auth.user = res.data;
-            state.activeMenu = 'dashboard';
-            showToast('Selamat datang, ' + res.data.nama_lengkap + '!');
-            await syncSupabaseData();
           } catch (err) {
-            showToast('Gagal login peserta: ' + err.message, 'error');
-          } finally {
-            state.isLoading = false;
-            render();
-          }
-        },
-        submitAdminLogin: async function (e) {
-          e.preventDefault();
-          var email = (document.getElementById('login-admin-email').value || '').trim();
-          var pass = document.getElementById('login-admin-pass').value || '';
-          if (IS_PREVIEW) {
-            window.app.quickLoginAdmin();
-            return;
-          }
-          if (!supabaseClient) {
-            showToast('Konfigurasi Supabase belum diisi.', 'error');
-            return;
-          }
-          state.isLoading = true;
-          render();
-          try {
-            var res = await supabaseClient.auth.signInWithPassword({ email: email, password: pass });
-            if (res.error) throw res.error;
-            state.auth.isAuthenticated = true;
-            state.auth.role = 'admin';
-            state.auth.user = { id: res.data.user.id, email: res.data.user.email, nama: res.data.user.email.split('@')[0] };
-            state.activeMenu = 'dashboard';
-            showToast('Login Admin berhasil!');
-            await syncSupabaseData();
-          } catch (err) {
-            showToast('Login Admin gagal: ' + err.message, 'error');
+            showToast('Login gagal: ' + err.message, 'error');
           } finally {
             state.isLoading = false;
             render();
@@ -2819,7 +2923,7 @@
       }
     })();
   </script>
-  <!-- Skrip Otomatis Terjemahkan Rumus Saat Soal Muncul dari Database -->
+<!-- Skrip Otomatis Terjemahkan Rumus Saat Soal Muncul dari Database -->
 <script>
   document.addEventListener("DOMContentLoaded", function() {
     function terjemahkanRumus() {
